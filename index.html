@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aki Nerd | Todos os links</title>
+<meta name="description" content="A história por trás dos seus universos favoritos. Filmes, séries, animes, HQs e games. YouTube, Instagram, TikTok e Bilibili do Aki Nerd.">
+<meta property="og:title" content="Aki Nerd">
+<meta property="og:description" content="A história por trás dos seus universos favoritos. Todos os canais do Aki Nerd num lugar só.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://akinerdoficial.github.io/img/avatar.png">
+<meta property="og:url" content="https://akinerdoficial.github.io/">
+<meta name="theme-color" content="#6D3BF5">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Unbounded";src:url(fontes/Unbounded-Black.ttf) format("truetype");font-weight:900;font-display:swap}
+@font-face{font-family:"ArchivoBlack";src:url(fontes/Archivo-Black.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"ArchivoExp";src:url(fontes/Archivo-BlackExpanded.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Archivo";src:url(fontes/Archivo-SemiBold.ttf) format("truetype");font-weight:600;font-display:swap}
+
+:root{--roxo:#6D3BF5;--limao:#C8F531;--preto:#111111;--branco:#FFFFFF;--verm:#FF2A1F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--roxo)}
+body{
+  min-height:100vh;min-height:100dvh;
+  font-family:"Archivo",system-ui,sans-serif;font-weight:600;color:var(--preto);
+  background-color:var(--roxo);
+  background-image:linear-gradient(rgba(255,255,255,.14) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.14) 1px,transparent 1px);
+  background-size:34px 34px;background-position:center top;
+  display:flex;justify-content:center;
+  padding:44px 20px 32px;
+}
+main{width:100%;max-width:460px;display:flex;flex-direction:column;align-items:center}
+
+/* Cabeçalho */
+h1{width:100%;display:flex;justify-content:center}
+.logo{display:block;width:100%;max-width:330px;height:auto}
+.lema{
+  margin-top:18px;font-family:"ArchivoExp",sans-serif;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--limao);text-align:center;line-height:1.5;max-width:320px
+}
+.temas{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.temas span{
+  font-family:"ArchivoExp",sans-serif;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--preto);color:var(--branco);border-radius:99px;padding:5px 10px
+}
+
+/* Botões */
+.links{list-style:none;width:100%;margin-top:30px;display:flex;flex-direction:column;gap:16px}
+.btn{
+  display:flex;align-items:center;gap:14px;width:100%;
+  text-decoration:none;color:var(--preto);background:var(--branco);
+  border:3px solid var(--preto);border-radius:16px;padding:12px 16px 12px 12px;
+  box-shadow:5px 5px 0 var(--preto);
+  transition:transform .12s ease,box-shadow .12s ease,background-color .12s ease
+}
+.btn:hover{background:var(--limao);transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--preto)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--preto)}
+.btn:focus-visible{outline:3px solid var(--limao);outline-offset:4px}
+
+.btn.destaque{background:var(--limao)}
+.btn.destaque:hover{background:var(--branco)}
+
+.ico{
+  flex:none;width:48px;height:48px;border-radius:12px;border:2.5px solid var(--preto);
+  display:grid;place-items:center;color:var(--branco)
+}
+.ico svg{width:26px;height:26px}
+.yt .ico{background:var(--verm)}
+.ig .ico{background:var(--roxo)}
+.tt .ico{background:var(--preto)}
+.bili .ico{background:#00A1D6}
+
+.txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.nome{font-family:"ArchivoBlack",sans-serif;font-size:17px;line-height:1.15}
+.sub{font-size:13px;line-height:1.3;color:#3d3a4a}
+.seta{flex:none;width:22px;height:22px}
+.selo{
+  align-self:flex-start;font-family:"ArchivoExp",sans-serif;font-size:9px;letter-spacing:.1em;
+  text-transform:uppercase;background:var(--preto);color:var(--limao);border-radius:99px;padding:3px 8px;margin-bottom:2px
+}
+
+footer{
+  margin-top:40px;font-family:"ArchivoExp",sans-serif;font-size:9.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:rgba(255,255,255,.75);text-align:center
+}
+
+@media (max-width:360px){
+  h1{font-size:26px}
+  .nome{font-size:15.5px}
+  .ico{width:44px;height:44px}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1><img class="logo" src="img/logo-aki-nerd.png" alt="AKI! Nerd" width="900" height="497"></h1>
+  <p class="lema">A história por trás dos seus universos favoritos</p>
+  <div class="temas"><span>Filmes</span><span>Séries</span><span>Animes</span><span>HQs</span><span>Games</span></div>
+
+  <ul class="links">
+    <li>
+      <a data-rede="youtube" class="btn destaque yt" href="https://www.youtube.com/@akinerd" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#FF2A1F"/></svg>
+        </span>
+        <span class="txt">
+          <span class="selo">Vídeo novo toda semana</span>
+          <span class="nome">YouTube</span>
+          <span class="sub">@akinerd · vídeos longos e Shorts</span>
+        </span>
+        <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </li>
+    <li>
+      <a data-rede="instagram" class="btn ig" href="https://www.instagram.com/akinerdoficial/" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="txt">
+          <span class="nome">Instagram</span>
+          <span class="sub">@akinerdoficial · notícias e Reels</span>
+        </span>
+        <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </li>
+    <li>
+      <a data-rede="tiktok" class="btn tt" href="https://www.tiktok.com/@akinerdoficial" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3v11.5a3.6 3.6 0 1 1-3.6-3.6"/><path d="M13.5 3c.4 2.7 2.4 4.6 5.2 4.8"/></svg>
+        </span>
+        <span class="txt">
+          <span class="nome">TikTok</span>
+          <span class="sub">@akinerdoficial · vídeos curtos</span>
+        </span>
+        <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </li>
+    <li>
+      <a data-rede="bilibili" class="btn bili" href="https://www.bilibili.tv/en/space/1073390006" target="_blank" rel="noopener">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3.5L10 6.2M16.5 3.5L14 6.2"/><rect x="3" y="6.5" width="18" height="13" rx="3.5"/><path d="M8.5 11.5v2M15.5 11.5v2"/></svg>
+        </span>
+        <span class="txt">
+          <span class="nome">Bilibili</span>
+          <span class="sub">Aki Nerd · nossos vídeos lá também</span>
+        </span>
+        <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </li>
+  </ul>
+
+  <footer>Aki Nerd · 2026</footer>
+</main>
+<script>
+/* Esconde o botão da rede de onde a pessoa veio.
+   Link na bio de cada rede: ?de=instagram, ?de=tiktok, ?de=youtube, ?de=bilibili
+   (sem ?de= aparecem todos). Reserva: reconhece o navegador interno do Instagram e do TikTok. */
+(function(){
+  var apelidos={ig:"instagram",insta:"instagram",instagram:"instagram",tt:"tiktok",tiktok:"tiktok",
+                yt:"youtube",youtube:"youtube",bili:"bilibili",bilibili:"bilibili"};
+  var de=(new URLSearchParams(location.search).get("de")||"").toLowerCase();
+  var rede=apelidos[de]||"";
+  if(!rede){
+    var ua=navigator.userAgent||"";
+    if(/Instagram/i.test(ua)) rede="instagram";
+    else if(/musical_ly|BytedanceWebview|TikTok/i.test(ua)) rede="tiktok";
+  }
+  if(!rede) return;
+  var a=document.querySelector('[data-rede="'+rede+'"]');
+  if(a && a.parentNode) a.parentNode.remove();
+})();
+</script>
+</body>
+</html>
